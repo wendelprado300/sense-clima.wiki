@@ -1,6 +1,8 @@
 A principio vai ser desenvolvido duas Threads, uma para o DHT22 
 
 ![image](https://github.com/user-attachments/assets/21ae44c1-543c-4796-bf4b-b7eaa1c3fdae)
+
+
 e uma para o envio dos dados via MQTT
 
 
