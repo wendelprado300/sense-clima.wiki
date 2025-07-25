@@ -25,8 +25,11 @@ as informações de humidade e temperatura são armazenadas em um payload, onde 
 
 a função utilizada para publicar os dados é a MQTT_Publish:
 foi feita uma pequena alteração para ajudar a entender se os dados estavam sendo publicados. 
-Retronado "certo" quando a mesnagem é publicada. 
-<img width="1173" height="420" alt="image" src="https://github.com/user-attachments/assets/77d6df78-d78d-4677-9fbe-e9b9b7cfc6de" />
+Retornado "certo" quando a mesnagem é publicada.
+<img width="588" height="422" alt="image" src="https://github.com/user-attachments/assets/4ea7af49-1be8-400c-9354-09ce3a0037fb" />
+
+
+
 
 
 
