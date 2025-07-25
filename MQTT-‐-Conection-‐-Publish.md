@@ -13,7 +13,7 @@ Assim de maneira geral, é isso que está acontecendo dentro do loop.
 * Quando conecta com sucesso, sai do while e continua o programa.
 
 está é a logica final, e foi implementada visto que o envio dos dados Via Mqtt falhavam após um minuto, foi verificado diversos parametros para aumentar
-esse tempo, mas visto que a aplicação não vai ficar publicando dados por mais de um minuto seguido, ao entrtar no modo de conservaçãode energia antes desse tempo já era o sufucuente para a  aplicação funcionar muito bem.  
+esse tempo, mas visto que a aplicação não vai ficar publicando dados por mais de um minuto seguido, ao entrar no modo de conservaçãode energia antes desse tempo já era o suficiente para a aplicação funcionar muito bem.  
 
 
 
