@@ -7,10 +7,10 @@ Ele verifica se o dispositivo está atualmente conectado ao broker MQTT  131.255
 
 Assim de maneira geral, é isso que está acontecendo dentro do loop.
 
-1 Verifica se ainda não está conectado ao servidor MQTT.
-2 Chama HT_FSM_MQTTConnect() → tenta conexão com o broker MQTT.
-3 Se falhar, imprime erro e espera 5s antes de tentar de novo.
-4 Quando conecta com sucesso, sai do while e continua o programa.
+* Verifica se ainda não está conectado ao servidor MQTT.
+* Chama HT_FSM_MQTTConnect() → tenta conexão com o broker MQTT.
+* Se falhar, imprime erro e espera 5s antes de tentar de novo.
+* Quando conecta com sucesso, sai do while e continua o programa.
 
 está é a logica final, e foi implementada visto que o envio dos dados Via Mqtt falhavam após um minuto, foi verificado diversos parametros para aumentar
 esse tempo, mas visto que a aplicação não vai ficar publicando dados por mais de um minuto seguido, ao entrtar no modo de conservaçãode energia antes desse tempo já era o sufucuente para a  aplicação funcionar muito bem.  
