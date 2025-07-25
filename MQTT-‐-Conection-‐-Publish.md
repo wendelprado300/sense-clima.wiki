@@ -16,5 +16,20 @@ Assim de maneira geral, é isso que está acontecendo dentro do loop.
 está é a logica final, e foi implementada visto que o envio dos dados Via Mqtt falhavam após um minuto, foi verificado diversos parametros para aumentar
 esse tempo, mas visto que a aplicação não vai ficar publicando dados por mais de um minuto seguido, ao entrar no modo de conservaçãode energia antes desse tempo já era o suficiente para a aplicação funcionar muito bem.  
 
+# **Publish**
+
+foi utilizado dois topicos principais para fazer os envio dos dados para o servidor MQTT. 
+<img width="577" height="55" alt="image" src="https://github.com/user-attachments/assets/2a1c7571-839b-423e-9490-f6d3cbe86d6e" />
+as informações de humidade e temperatura são armazenadas em um payload, onde será possivel publicar os dados formatados. 
+<img width="579" height="278" alt="image" src="https://github.com/user-attachments/assets/0b2710ae-78b8-4fe0-9417-f4a78b1d60bf" />
+
+a função utilizada para publicar os dados é a MQTT_Publish:
+foi feita uma pequena alteração para ajudar a entender se os dados estavam sendo publicados. 
+Retronado "certo" quando a mesnagem é publicada. 
+<img width="1173" height="420" alt="image" src="https://github.com/user-attachments/assets/77d6df78-d78d-4677-9fbe-e9b9b7cfc6de" />
+
+
+
+
 
 
