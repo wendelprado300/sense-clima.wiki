@@ -11,4 +11,11 @@ slpManPlatVoteEnableSleep --> Libera o sono após o módulo sinalizar "ok"
  slpManDeepSlpTimerStart  ---> define o tempo de hibernação, e foi utilizado um tempo fixo de 1 minuto. 
 
 
+dentro dos arquivos é possivel visualizar os tipos de modos de sono/hibernação : 
+<img width="459" height="201" alt="image" src="https://github.com/user-attachments/assets/9e3d37d6-7e09-472b-8504-3726a78270e0" />
+
+e foi utilizado o SLP_HIB_STATE que é o estado mais profundo, e também que ao acordar, realiza o boot do sistema desde o começo. 
+
+
+
 
