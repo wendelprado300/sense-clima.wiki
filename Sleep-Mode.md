@@ -16,6 +16,10 @@ dentro dos arquivos é possivel visualizar os tipos de modos de sono/hibernaçã
 
 e foi utilizado o SLP_HIB_STATE que é o estado mais profundo, e também que ao acordar, realiza o boot do sistema desde o começo. 
 
+A chamada da função ocorre logo após a publicação dos cinco dados de humidade e temperatura. 
+<img width="328" height="68" alt="image" src="https://github.com/user-attachments/assets/0d05bf59-ba14-4cfb-bcbc-0afdfded79eb" />
+
+
 
 
 
