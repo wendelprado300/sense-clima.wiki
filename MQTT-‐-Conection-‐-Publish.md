@@ -1,3 +1,4 @@
+# **CONNECTION**
 Dentro da função principal do programa é onde existe uma função que vai verificar a conexão com o servidor, e a thread HT_Dht_Thread_star que vai fazer a aquisição dos dados do sensor e fazer sua publicação.
 
 <img width="470" height="313" alt="image" src="https://github.com/user-attachments/assets/f154fa1b-300d-4a40-a472-664e9810a9c4" />
